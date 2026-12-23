@@ -1,0 +1,2 @@
+# uts_pemrogramandasar_1a
+pendidikan informatika
